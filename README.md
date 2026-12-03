@@ -45,7 +45,7 @@ Python 3.14.6. Es la versión con la que ejecutamos y verificamos los comandos d
 | opencv-python | 5.0.0.93 | Canny, morfología, umbralado, componentes conectadas, contornos, K-means |
 | matplotlib | 3.11.2 | Figuras de cada etapa |
 
-El archivo `requirements.txt` no fija versiones. En nuestro entorno estaba instalado `opencv-contrib-python` 5.0.0.93, que incluye todo lo de `opencv-python`.
+Las versiones de la tabla son las de nuestro entorno. Ahí estaba instalado `opencv-contrib-python` 5.0.0.93, que incluye todo lo de `opencv-python`.
 
 ## Instalación
 
@@ -54,7 +54,7 @@ Desde esta carpeta, en Linux o macOS:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+pip install numpy opencv-python matplotlib
 ```
 
 En Windows cambia la activación del entorno:
@@ -62,7 +62,7 @@ En Windows cambia la activación del entorno:
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+pip install numpy opencv-python matplotlib
 ```
 
 ## Ejecución
